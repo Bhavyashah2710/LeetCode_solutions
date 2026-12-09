@@ -1,32 +1,28 @@
 class Solution {
     public int shipWithinDays(int[] weights, int days) {
-        int low = 0;
-        int high = 0;
-        for (int w : weights) {
-            low = Math.max(low, w); 
-            high += w;           
+        int min = 0 ;
+        int max =  0 ;
+        for(int w : weights){
+            min = Math.max( min , w );
+            max += w ;
         }
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
-            if (canShip(weights, days, mid)) {
-                high = mid - 1;
-            } else {
-                low = mid + 1;
-            }
+        while(min<=max){
+            int mid = min + (max-min)/2 ;
+            if(fun(weights,days,mid)) max = mid-1 ;
+            else min = mid + 1 ;
         }
-        return low;
+        return min ;      
     }
-    private boolean canShip(int[] weights, int days, int capacity) {
-        int daysUsed = 1;
-        int currentLoad = 0;
-        for (int w : weights) {
-            if (currentLoad + w <= capacity) {
-                currentLoad += w;
-            } else {
-                daysUsed++;
-                currentLoad = w;
+    public boolean fun(int[] weights , int days , int capa){
+        int b = 1 ;
+        int v = 0 ;
+        for(int w : weights){
+            if( v + w <= capa)    v+=w;
+            else {
+                b++;
+                v = w;
             }
         }
-        return daysUsed <= days;
+        return b <= days;
     }
 }
