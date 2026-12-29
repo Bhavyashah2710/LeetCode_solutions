@@ -21,6 +21,7 @@
 | [0056-merge-intervals](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -272,6 +273,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0268-missing-number) |
@@ -532,4 +534,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0852-peak-index-in-a-mountain-array) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Bhavyashah2710/LeetCode_solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
